@@ -1,0 +1,310 @@
+@import "tailwindcss";
+@import "leaflet/dist/leaflet.css";
+
+/* Tailwind v4 selector-based dark variant tied to data-theme="dark" */
+@custom-variant dark (&:where([data-theme="dark"], [data-theme="dark"] *));
+
+/* ==========================================================================
+   SAR-Cast Penanggungan · Tailwind v4 CSS-First Design Tokens (OKLCH)
+   Outdoor Mineral Paper (Light default) & Volcanic Basalt (Posko Dark)
+   ========================================================================== */
+:root,
+[data-theme="light"] {
+  --bg-canvas: oklch(0.962 0.004 155);
+  --bg-surface: oklch(1 0 0);
+  --bg-surface-2: oklch(0.976 0.003 155);
+  --bg-surface-hover: oklch(0.946 0.007 155);
+  --bg-inset: oklch(0.938 0.008 155);
+  --bg-header: oklch(0.962 0.004 155 / 0.9);
+  --border-subtle: oklch(0.892 0.009 160);
+  --border-strong: oklch(0.795 0.014 165);
+
+  --text-primary: oklch(0.215 0.018 220);
+  --text-secondary: oklch(0.395 0.022 218);
+  --text-muted: oklch(0.525 0.018 215);
+
+  /* Perceptually uniform OKLCH semantic status & domain colors (WCAG AA on light) */
+  --accent-safe: oklch(0.515 0.118 160);
+  --accent-warn: oklch(0.585 0.145 64);
+  --accent-danger: oklch(0.515 0.175 27);
+  --accent-sky: oklch(0.495 0.115 240);
+  --accent-sun: oklch(0.555 0.135 84);
+  --accent-candi: oklch(0.565 0.105 74);
+
+  --chart-grid: #dce4e0;
+  --chart-axis: #4a5d66;
+  --tooltip-bg: #ffffff;
+  --tooltip-border: #c4d1cb;
+
+  --tabs-dur: 240ms;
+  --tabs-ease: cubic-bezier(0.22, 1, 0.36, 1);
+  --panel-open-dur: 280ms;
+  --panel-ease: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+[data-theme="dark"] {
+  --bg-canvas: oklch(0.188 0.010 218);
+  --bg-surface: oklch(0.228 0.012 216);
+  --bg-surface-2: oklch(0.262 0.013 214);
+  --bg-surface-hover: oklch(0.295 0.015 212);
+  --bg-inset: oklch(0.198 0.011 218);
+  --bg-header: oklch(0.188 0.010 218 / 0.9);
+  --border-subtle: oklch(0.310 0.014 214);
+  --border-strong: oklch(0.390 0.017 212);
+
+  --text-primary: oklch(0.955 0.005 200);
+  --text-secondary: oklch(0.755 0.016 210);
+  --text-muted: oklch(0.605 0.016 212);
+
+  /* Luminous OKLCH accents calibrated for dark basalt surfaces */
+  --accent-safe: oklch(0.745 0.125 162);
+  --accent-warn: oklch(0.765 0.145 68);
+  --accent-danger: oklch(0.705 0.165 25);
+  --accent-sky: oklch(0.705 0.115 236);
+  --accent-sun: oklch(0.815 0.135 88);
+  --accent-candi: oklch(0.745 0.105 76);
+
+  --chart-grid: #222e35;
+  --chart-axis: #8b9ca4;
+  --tooltip-bg: #131a1f;
+  --tooltip-border: #33424a;
+}
+
+@theme inline {
+  /* Typography */
+  --font-sans: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  --font-display: "Outfit", "Plus Jakarta Sans", system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, monospace;
+
+  /* Surfaces & Ink */
+  --color-canvas: var(--bg-canvas);
+  --color-surface: var(--bg-surface);
+  --color-surface-2: var(--bg-surface-2);
+  --color-surface-hover: var(--bg-surface-hover);
+  --color-inset: var(--bg-inset);
+  --color-header: var(--bg-header);
+  --color-line: var(--border-subtle);
+  --color-line-strong: var(--border-strong);
+
+  --color-ink: var(--text-primary);
+  --color-ink-secondary: var(--text-secondary);
+  --color-ink-muted: var(--text-muted);
+
+  /* Semantic Status & Domain Accents */
+  --color-safe: var(--accent-safe);
+  --color-warn: var(--accent-warn);
+  --color-danger: var(--accent-danger);
+  --color-sky: var(--accent-sky);
+  --color-sun: var(--accent-sun);
+  --color-candi: var(--accent-candi);
+
+  /* Map Pin Legend Tokens */
+  --color-pin-pos: #3b82f6;
+  --color-pin-camp: #10b981;
+  --color-pin-peak: #f59e0b;
+  --color-pin-candi: #c89b54;
+}
+
+@layer base {
+  html,
+  body {
+    background-color: var(--bg-canvas);
+    color: var(--text-primary);
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+    transition: background-color 180ms ease, color 180ms ease;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    font-family: var(--font-display);
+    letter-spacing: -0.02em;
+  }
+
+  .font-mono-num {
+    font-family: var(--font-mono);
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+/* Primary editorial panels — crisp hairlines, disciplined geometry */
+.field-card {
+  background: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  border-radius: 14px;
+}
+
+.field-card-elevated {
+  background: var(--bg-surface-2);
+  border: 1px solid var(--border-subtle);
+  border-radius: 10px;
+}
+
+.surface-inset {
+  background: var(--bg-inset);
+  border: 1px solid var(--border-subtle);
+}
+
+.instrument-strip {
+  background: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  border-radius: 14px;
+}
+
+/* Sliding Pill Segmented Control */
+.t-tabs {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  gap: 2px;
+  padding: 3px;
+  border-radius: 10px;
+  background: var(--bg-inset);
+  border: 1px solid var(--border-subtle);
+}
+
+.t-tabs-pill {
+  position: absolute;
+  top: 3px;
+  left: 0;
+  height: calc(100% - 6px);
+  border-radius: 7px;
+  background: var(--bg-surface);
+  border: 1px solid var(--border-strong);
+  box-shadow: 0 1px 2px rgba(15, 23, 26, 0.08);
+  z-index: 0;
+  pointer-events: none;
+  transition:
+    transform var(--tabs-dur) var(--tabs-ease),
+    width var(--tabs-dur) var(--tabs-ease),
+    border-color 180ms ease;
+  will-change: transform, width;
+}
+
+.t-tabs[data-accent="safe"] .t-tabs-pill {
+  border-color: color-mix(in oklab, var(--accent-safe) 55%, var(--border-subtle));
+}
+
+.t-tabs[data-accent="warn"] .t-tabs-pill {
+  border-color: color-mix(in oklab, var(--accent-warn) 55%, var(--border-subtle));
+}
+
+.t-tab {
+  position: relative;
+  z-index: 1;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  height: 32px;
+  padding: 0 10px;
+  border-radius: 7px;
+  font-size: 0.8125rem;
+  font-weight: 500;
+  color: var(--text-secondary);
+  background: transparent;
+  border: 0;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: color var(--tabs-dur) var(--tabs-ease);
+}
+
+@media (min-width: 640px) {
+  .t-tab {
+    padding: 0 13px;
+  }
+}
+
+.t-tab[aria-selected="true"] {
+  color: var(--text-primary);
+  font-weight: 600;
+}
+
+.t-tab:not([aria-selected="true"]):hover {
+  color: var(--text-primary);
+}
+
+.t-tab:focus {
+  outline: none;
+}
+
+.t-tab:focus-visible {
+  outline: 2px solid var(--accent-safe);
+  outline-offset: -2px;
+}
+
+.t-tabs[data-accent="warn"] .t-tab:focus-visible {
+  outline-color: var(--accent-warn);
+}
+
+@keyframes tPanelEnter {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.t-panel-enter {
+  animation: tPanelEnter var(--panel-open-dur) var(--panel-ease) both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .t-tabs-pill,
+  .t-tab,
+  .t-panel-enter {
+    transition: none !important;
+    animation: none !important;
+  }
+}
+
+.leaflet-container {
+  background: var(--bg-inset);
+  font-family: var(--font-sans);
+}
+
+/* Dark Basalt Topographic Tile Filter: toned-down roads so 6 bright trails pop cleanly */
+.dark-basalt-topo-tiles {
+  filter: invert(100%) hue-rotate(192deg) saturate(28%) brightness(65%) contrast(108%);
+}
+
+/* Custom Route Marker Pins (Pos, Camp, Peak) */
+.route-pin-icon {
+  background: transparent !important;
+  border: none !important;
+}
+
+.leaflet-popup-content-wrapper {
+  background: var(--bg-surface);
+  color: var(--text-primary);
+  border: 1px solid var(--border-strong);
+  border-radius: 10px;
+  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.22);
+}
+
+.leaflet-popup-tip {
+  background: var(--bg-surface);
+}
+
+.leaflet-control-zoom a {
+  background-color: var(--bg-surface) !important;
+  color: var(--text-primary) !important;
+  border-color: var(--border-strong) !important;
+}
+
+::-webkit-scrollbar {
+  width: 7px;
+  height: 7px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: var(--border-strong);
+  border-radius: 999px;
+}

@@ -1,0 +1,130 @@
+{
+  "real_data_audit": [
+    {
+      "dataset": "weather_historical_daily.csv",
+      "rows": 2152,
+      "cols": 25,
+      "missing_pct": 0.0,
+      "zero_pct_key_cols": {
+        "temperature_2m_max": 0.0,
+        "wind_gusts_10m_max": 0.0
+      },
+      "issues": [],
+      "verdict": "PASS_REAL"
+    },
+    {
+      "dataset": "weather_forecast_hourly_7d.csv",
+      "rows": 168,
+      "cols": 16,
+      "missing_pct": 0.0,
+      "zero_pct_key_cols": {
+        "temperature_2m": 0.0,
+        "visibility": 0.0,
+        "wind_gusts_10m": 0.0
+      },
+      "issues": [],
+      "verdict": "PASS_REAL"
+    },
+    {
+      "dataset": "bmkg_weather_trawas_live.csv",
+      "rows": 133,
+      "cols": 14,
+      "missing_pct": 7.14,
+      "zero_pct_key_cols": {
+        "temp_c": 0.0,
+        "humidity_pct": 0.0
+      },
+      "issues": [],
+      "verdict": "PASS_REAL"
+    },
+    {
+      "dataset": "earthquakes_east_java_usgs.csv",
+      "rows": 199,
+      "cols": 10,
+      "missing_pct": 0.0,
+      "zero_pct_key_cols": {
+        "magnitude": 0.0,
+        "distance_to_penanggungan_km": 0.0
+      },
+      "issues": [],
+      "verdict": "PASS_REAL"
+    },
+    {
+      "dataset": "earthquakes_bmkg_felt_live.csv",
+      "rows": 15,
+      "cols": 11,
+      "missing_pct": 0.0,
+      "zero_pct_key_cols": {},
+      "issues": [],
+      "verdict": "PASS_REAL"
+    },
+    {
+      "dataset": "penanggungan_pois_osm.csv",
+      "rows": 61,
+      "cols": 8,
+      "missing_pct": 11.89,
+      "zero_pct_key_cols": {
+        "dem_elevation_m": 0.0
+      },
+      "issues": [],
+      "verdict": "PASS_REAL"
+    },
+    {
+      "dataset": "demand_trends_weekly.csv",
+      "rows": 262,
+      "cols": 12,
+      "missing_pct": 0.0,
+      "zero_pct_key_cols": {
+        "gunung penanggungan": 1.15,
+        "tamiajeng": 69.08,
+        "jolotundo": 0.0,
+        "puncak bayangan": 93.89
+      },
+      "issues": [
+        "Severe zero-inflation (>65% zeros) in: tamiajeng, puncak bayangan"
+      ],
+      "verdict": "FLAGGED_FOR_SDV"
+    },
+    {
+      "dataset": "incidents_verified_real.csv",
+      "rows": 9,
+      "cols": 29,
+      "missing_pct": 3.45,
+      "zero_pct_key_cols": {},
+      "issues": [
+        "Small sample size (n=9 < 30)"
+      ],
+      "verdict": "FLAGGED_FOR_SDV"
+    }
+  ],
+  "sdv_synthesis_reports": {
+    "incidents_sdv_augmented.csv": {
+      "synthesizer": "Regime-Aware GaussianCopulaSynthesizer (SDV 2.2.0)",
+      "source_real_rows": 9,
+      "synthetic_rows": 150,
+      "overall_quality_pct": 90.07,
+      "properties_pct": {
+        "Column Shapes": 87.17,
+        "Column Pair Trends": 92.97
+      },
+      "geo_bounds_verified": {
+        "lat_min": -7.6239,
+        "lat_max": -7.6036,
+        "lon_min": 112.5975,
+        "lon_max": 112.6328
+      },
+      "reason": "Arsip insiden terverifikasi dari media/BPBD hanya berjumlah 9 kejadian (terlalu sedikit untuk peta sebaran kepadatan). Pembuatan data sintetis SDV dipisah per kategori (kebakaran hutan vs insiden pendaki) agar kondisi cuaca fisiknya tetap realistis dan tidak dicampur ke data utama SARIMA."
+    },
+    "daily_operations_sdv.csv": {
+      "synthesizer": "Month-Stratified GaussianCopulaSynthesizer (SDV 2.2.0)",
+      "source_real_rows": 1828,
+      "synthetic_rows": 1000,
+      "overall_quality_pct": 98.22,
+      "properties_pct": {
+        "Column Shapes": 97.73,
+        "Column Pair Trends": 98.71
+      },
+      "reason": "Data log tiket pendaki harian per jalur tidak tersedia secara terbuka dan sebagian kata kunci Google Trends per jalur didominasi nilai nol. SDV dilatih terpisah per bulan dari 1.827 hari data cuaca dan minat riil untuk menjaga pola musim kemarau vs hujan, lalu disimpan terpisah sebagai simulasi operasional."
+    }
+  }
+}

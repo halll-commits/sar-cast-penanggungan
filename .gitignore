@@ -1,0 +1,31 @@
+# Dependencies & build outputs
+node_modules/
+web/node_modules/
+web/dist/
+web/.vite/
+web/.netlify/
+web/.ui_backup_before_redesign/
+web/transitions/
+*.log
+
+# Python virtualenvs & cache
+.venv_sdv/
+.venv/
+__pycache__/
+*.py[cod]
+
+# Local tooling & academic/UAS archives
+.superpowers/
+referensi/
+uas_deliverables/
+UAS_AST_KhalidAthallahPrionggo_3325600047/
+UAS_AST_*.zip
+UAS Prak AST *.pdf
+UAS_AST_Penanggungan_SARIMA.ipynb
+proxy_demand_penanggungan.ipynb
+Deck_Presentasi_SAR_Cast.md
+Laporan_SAR_Cast_Penanggungan.md
+docs/
+verify_*.py
+*.mp4
+*.zip

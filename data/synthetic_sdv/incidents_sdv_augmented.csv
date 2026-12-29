@@ -1,0 +1,151 @@
+incident_id,latitude,longitude,victims_count,fatalities,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max,wind_gusts_10m_max,consecutive_dry_days,incident_category,trail_group,severity,hiker_mode_clean,summit_temp_min_est_c,data_origin
+SDV-INC-001,-7.6223,112.5989,1,1,19.1487,15.7,50.9053,5.4129,52.4673,0.0,Kecelakaan / Kelelahan,Sumber Lumpang,Tinggi,Camp,15.44,sdv_gaussian_copula_regime
+SDV-INC-002,-7.6163,112.6014,0,0,21.6753,13.6,0.0,12.7669,29.9721,1.9881,Karhutla,Jolotundo / Bekel,Tinggi,Penutupan Jalur,13.34,sdv_gaussian_copula_regime
+SDV-INC-003,-7.6155,112.6284,2,0,19.9033,13.6,0.0,5.9797,48.1856,0.0,Tersesat / Hipotermia,Kunjorowesi,Kritis,Camp,13.34,sdv_gaussian_copula_regime
+SDV-INC-004,-7.6207,112.6173,1,1,20.8808,16.8,49.8432,6.059,27.9967,0.0,Kecelakaan / Kelelahan,Tamiajeng,Tinggi,Tektok,16.54,sdv_gaussian_copula_regime
+SDV-INC-005,-7.6228,112.5989,1,1,20.1025,15.4,38.3102,5.7823,43.2,0.0,Banjir Bandang,Sumber Lumpang,Kritis,Tektok,15.14,sdv_gaussian_copula_regime
+SDV-INC-006,-7.6156,112.6028,0,0,22.8682,14.1,0.0,12.8297,32.5074,2.2371,Karhutla,Jolotundo / Bekel,Tinggi,Penutupan Jalur,13.84,sdv_gaussian_copula_regime
+SDV-INC-007,-7.6054,112.6314,2,0,23.0289,13.8,3.4246,11.6795,27.353,0.0,Tersesat / Hipotermia,Kunjorowesi,Sedang,Camp,13.54,sdv_gaussian_copula_regime
+SDV-INC-008,-7.6171,112.6266,2,0,19.9419,15.6,27.6106,5.641,43.4453,0.0,Tersesat / Hipotermia,Kunjorowesi,Tinggi,Camp,15.34,sdv_gaussian_copula_regime
+SDV-INC-009,-7.6159,112.62,1,0,19.8108,15.3,2.5716,6.1384,50.0241,0.0,Tersesat / Hipotermia,Tamiajeng,Tinggi,Camp,15.04,sdv_gaussian_copula_regime
+SDV-INC-010,-7.6064,112.6179,1,0,19.4344,15.1,49.6243,5.8853,43.2,0.0,Kecelakaan / Kelelahan,Tamiajeng,Kritis,Tektok,14.84,sdv_gaussian_copula_regime
+SDV-INC-011,-7.6098,112.6259,2,0,20.7816,15.9,35.2493,9.3682,30.1931,0.0,Tersesat / Hipotermia,Kunjorowesi,Kritis,Tektok,15.64,sdv_gaussian_copula_regime
+SDV-INC-012,-7.6135,112.6084,0,0,25.7394,15.4,0.0251,12.8588,38.8085,2.4186,Karhutla,Jolotundo / Bekel,Sedang,Penutupan Jalur,15.14,sdv_gaussian_copula_regime
+SDV-INC-013,-7.61,112.6249,0,0,25.9991,16.5,0.2934,13.3702,40.9924,6.7387,Karhutla,Multi-Jalur (Trawas-Ngoro),Kritis,Penutupan Jalur,16.24,sdv_gaussian_copula_regime
+SDV-INC-014,-7.6161,112.6017,0,0,21.9507,13.7,0.0,12.9381,30.4834,3.1854,Karhutla,Jolotundo / Bekel,Tinggi,Penutupan Jalur,13.44,sdv_gaussian_copula_regime
+SDV-INC-015,-7.6143,112.6054,0,0,25.1709,15.0,0.0099,11.864,37.3494,1.7065,Karhutla,Jolotundo / Bekel,Sedang,Penutupan Jalur,14.74,sdv_gaussian_copula_regime
+SDV-INC-016,-7.6045,112.6256,2,0,21.0288,15.2,4.46,12.4448,30.6815,0.0,Kecelakaan / Kelelahan,Tamiajeng,Sedang,Tektok,14.94,sdv_gaussian_copula_regime
+SDV-INC-017,-7.6238,112.6048,1,1,22.5765,16.7,36.5834,6.6292,32.2873,0.3736,Banjir Bandang,Sumber Lumpang,Tinggi,Tektok,16.44,sdv_gaussian_copula_regime
+SDV-INC-018,-7.6153,112.6178,1,1,20.3069,15.2,1.101,9.604,46.1089,0.0,Kecelakaan / Kelelahan,Sumber Lumpang,Sedang,Camp,14.94,sdv_gaussian_copula_regime
+SDV-INC-019,-7.6214,112.615,2,1,20.0657,14.7,50.8338,5.5056,30.1789,0.0,Kecelakaan / Kelelahan,Kunjorowesi,Tinggi,Camp,14.44,sdv_gaussian_copula_regime
+SDV-INC-020,-7.616,112.6246,1,1,20.857,16.1,0.0,12.1298,54.0121,1.9163,Tersesat / Hipotermia,Sumber Lumpang,Kritis,Camp,15.84,sdv_gaussian_copula_regime
+SDV-INC-021,-7.6136,112.6078,0,0,25.7272,15.3,0.1196,11.245,38.7002,1.5079,Karhutla,Multi-Jalur (Trawas-Ngoro),Sedang,Penutupan Jalur,15.04,sdv_gaussian_copula_regime
+SDV-INC-022,-7.622,112.6156,1,1,22.9746,16.5,29.6465,8.3868,30.4277,0.0,Kecelakaan / Kelelahan,Jolotundo / Bekel,Kritis,Tektok,16.24,sdv_gaussian_copula_regime
+SDV-INC-023,-7.6136,112.6076,0,0,25.7281,15.3,0.1814,10.3162,38.7579,1.2239,Karhutla,Multi-Jalur (Trawas-Ngoro),Sedang,Penutupan Jalur,15.04,sdv_gaussian_copula_regime
+SDV-INC-024,-7.6216,112.6002,1,1,19.7117,15.4,38.294,5.5803,45.2136,0.0,Banjir Bandang,Sumber Lumpang,Tinggi,Tektok,15.14,sdv_gaussian_copula_regime
+SDV-INC-025,-7.6202,112.6158,1,1,20.0803,14.7,1.753,6.0637,48.553,0.0,Kecelakaan / Kelelahan,Jolotundo / Bekel,Kritis,Camp,14.44,sdv_gaussian_copula_regime
+SDV-INC-026,-7.6207,112.6195,1,1,23.6208,16.6,0.0,10.4348,43.2,1.407,Kecelakaan / Kelelahan,Jolotundo / Bekel,Kritis,Tektok,16.34,sdv_gaussian_copula_regime
+SDV-INC-027,-7.6217,112.598,1,1,23.9468,16.2,36.6929,11.4095,28.5007,0.9167,Banjir Bandang,Sumber Lumpang,Sedang,Tektok,15.94,sdv_gaussian_copula_regime
+SDV-INC-028,-7.6195,112.6069,1,1,19.4706,16.2,37.6804,5.5553,48.52,0.0,Kecelakaan / Kelelahan,Jolotundo / Bekel,Tinggi,Tektok,15.94,sdv_gaussian_copula_regime
+SDV-INC-029,-7.6151,112.6189,1,0,20.6631,16.9,36.8225,9.2951,36.1037,0.0,Tersesat / Hipotermia,Jolotundo / Bekel,Tinggi,Tektok,16.64,sdv_gaussian_copula_regime
+SDV-INC-030,-7.6142,112.6056,0,0,25.3525,15.1,0.0,13.1016,37.9237,4.5493,Karhutla,Jolotundo / Bekel,Sedang,Penutupan Jalur,14.84,sdv_gaussian_copula_regime
+SDV-INC-031,-7.6151,112.6038,0,0,23.8042,14.5,0.0842,9.8308,34.3712,1.074,Karhutla,Jolotundo / Bekel,Tinggi,Penutupan Jalur,14.24,sdv_gaussian_copula_regime
+SDV-INC-032,-7.6156,112.6028,0,0,22.885,14.1,0.0,13.1063,32.566,4.576,Karhutla,Jolotundo / Bekel,Tinggi,Penutupan Jalur,13.84,sdv_gaussian_copula_regime
+SDV-INC-033,-7.6194,112.6227,2,1,22.1997,15.4,29.7138,7.4953,28.8111,0.0,Tersesat / Hipotermia,Kunjorowesi,Tinggi,Tektok,15.14,sdv_gaussian_copula_regime
+SDV-INC-034,-7.6138,112.6068,0,0,25.7163,15.3,0.1914,10.028,38.5921,1.1302,Karhutla,Multi-Jalur (Trawas-Ngoro),Sedang,Penutupan Jalur,15.04,sdv_gaussian_copula_regime
+SDV-INC-035,-7.6144,112.6051,0,0,24.9036,14.9,0.1361,10.0233,36.792,1.1277,Karhutla,Multi-Jalur (Trawas-Ngoro),Sedang,Penutupan Jalur,14.64,sdv_gaussian_copula_regime
+SDV-INC-036,-7.6185,112.6165,2,0,20.482,15.8,55.1249,5.8343,27.6693,0.0,Kecelakaan / Kelelahan,Kunjorowesi,Tinggi,Tektok,15.54,sdv_gaussian_copula_regime
+SDV-INC-037,-7.6093,112.6195,1,0,19.619,16.3,0.0,8.5296,53.8088,0.3687,Tersesat / Hipotermia,Sumber Lumpang,Kritis,Camp,16.04,sdv_gaussian_copula_regime
+SDV-INC-038,-7.6162,112.6015,0,0,21.7629,13.7,0.0,11.8127,30.2134,1.6749,Karhutla,Jolotundo / Bekel,Tinggi,Penutupan Jalur,13.44,sdv_gaussian_copula_regime
+SDV-INC-039,-7.6131,112.6101,0,0,25.7659,15.5,0.2024,10.392,39.0471,1.2485,Karhutla,Multi-Jalur (Trawas-Ngoro),Sedang,Penutupan Jalur,15.24,sdv_gaussian_copula_regime
+SDV-INC-040,-7.6158,112.6023,0,0,22.4781,14.0,0.0,10.7963,31.6692,1.3744,Karhutla,Jolotundo / Bekel,Tinggi,Penutupan Jalur,13.74,sdv_gaussian_copula_regime
+SDV-INC-041,-7.6138,112.6276,2,0,20.9476,15.3,35.3185,8.868,28.4126,0.0,Tersesat / Hipotermia,Kunjorowesi,Kritis,Tektok,15.04,sdv_gaussian_copula_regime
+SDV-INC-042,-7.6205,112.6167,1,1,19.1857,14.3,22.9134,5.4201,53.7142,0.0,Tersesat / Hipotermia,Tamiajeng,Tinggi,Camp,14.04,sdv_gaussian_copula_regime
+SDV-INC-043,-7.6172,112.6168,1,0,20.1882,15.6,44.5151,5.9834,33.1773,0.0,Kecelakaan / Kelelahan,Tamiajeng,Tinggi,Tektok,15.34,sdv_gaussian_copula_regime
+SDV-INC-044,-7.6142,112.6057,0,0,25.3121,15.1,0.0073,12.2071,37.9005,1.7987,Karhutla,Jolotundo / Bekel,Sedang,Penutupan Jalur,14.84,sdv_gaussian_copula_regime
+SDV-INC-045,-7.6148,112.6044,0,0,24.2471,14.7,0.0,13.092,35.5476,4.4053,Karhutla,Jolotundo / Bekel,Sedang,Penutupan Jalur,14.44,sdv_gaussian_copula_regime
+SDV-INC-046,-7.6208,112.6156,1,1,22.5748,16.5,10.1381,9.6337,36.8343,0.531,Kecelakaan / Kelelahan,Jolotundo / Bekel,Kritis,Tektok,16.24,sdv_gaussian_copula_regime
+SDV-INC-047,-7.6174,112.6174,1,1,20.8511,15.8,19.93,8.8166,41.4486,0.0,Kecelakaan / Kelelahan,Jolotundo / Bekel,Kritis,Tektok,15.54,sdv_gaussian_copula_regime
+SDV-INC-048,-7.6207,112.6199,1,1,23.5662,15.9,5.4438,8.9111,34.0974,0.0,Kecelakaan / Kelelahan,Tamiajeng,Kritis,Tektok,15.64,sdv_gaussian_copula_regime
+SDV-INC-049,-7.6112,112.6215,2,0,20.3305,14.7,50.4532,6.5037,26.9898,0.0,Kecelakaan / Kelelahan,Kunjorowesi,Kritis,Tektok,14.44,sdv_gaussian_copula_regime
+SDV-INC-050,-7.6125,112.6306,2,0,20.6324,15.1,1.2432,8.0188,43.2,0.0,Tersesat / Hipotermia,Kunjorowesi,Kritis,Camp,14.84,sdv_gaussian_copula_regime
+SDV-INC-051,-7.6083,112.6287,2,0,26.5238,16.9,37.5184,13.1713,25.6273,0.0,Tersesat / Hipotermia,Kunjorowesi,Sedang,Tektok,16.64,sdv_gaussian_copula_regime
+SDV-INC-052,-7.621,112.6157,1,1,20.0241,16.6,4.1557,5.9928,50.8951,0.272,Tersesat / Hipotermia,Sumber Lumpang,Tinggi,Camp,16.34,sdv_gaussian_copula_regime
+SDV-INC-053,-7.6235,112.5985,1,1,19.6955,16.1,52.0253,5.462,43.8264,0.0,Banjir Bandang,Sumber Lumpang,Tinggi,Tektok,15.84,sdv_gaussian_copula_regime
+SDV-INC-054,-7.6146,112.6048,0,0,24.6577,14.8,0.0,13.1267,36.1826,4.7283,Karhutla,Jolotundo / Bekel,Sedang,Penutupan Jalur,14.54,sdv_gaussian_copula_regime
+SDV-INC-055,-7.6154,112.6274,2,0,21.0187,15.0,0.0,10.2896,43.2,0.0,Tersesat / Hipotermia,Tamiajeng,Sedang,Camp,14.74,sdv_gaussian_copula_regime
+SDV-INC-056,-7.6095,112.6228,1,0,20.4598,15.8,9.5685,9.4572,43.2,0.0,Tersesat / Hipotermia,Tamiajeng,Kritis,Tektok,15.54,sdv_gaussian_copula_regime
+SDV-INC-057,-7.6125,112.6128,0,0,25.8105,15.7,0.1425,12.3734,39.4019,1.8726,Karhutla,Multi-Jalur (Trawas-Ngoro),Kritis,Penutupan Jalur,15.44,sdv_gaussian_copula_regime
+SDV-INC-058,-7.6138,112.6071,0,0,25.7171,15.3,0.0525,12.1558,38.6742,1.797,Karhutla,Jolotundo / Bekel,Sedang,Penutupan Jalur,15.04,sdv_gaussian_copula_regime
+SDV-INC-059,-7.6153,112.6033,0,0,23.3742,14.3,0.0,11.4198,33.7213,1.5713,Karhutla,Jolotundo / Bekel,Tinggi,Penutupan Jalur,14.04,sdv_gaussian_copula_regime
+SDV-INC-060,-7.6193,112.6041,1,1,20.191,16.7,37.4099,6.9941,43.2,0.0,Banjir Bandang,Sumber Lumpang,Kritis,Tektok,16.44,sdv_gaussian_copula_regime
+SDV-INC-061,-7.6229,112.6006,1,1,25.0539,15.7,37.7609,9.9874,26.7481,0.0,Banjir Bandang,Sumber Lumpang,Sedang,Tektok,15.44,sdv_gaussian_copula_regime
+SDV-INC-062,-7.6121,112.6156,0,0,25.8472,15.9,0.16,12.8316,39.7354,2.2676,Karhutla,Multi-Jalur (Trawas-Ngoro),Kritis,Penutupan Jalur,15.64,sdv_gaussian_copula_regime
+SDV-INC-063,-7.6147,112.6045,0,0,24.4621,14.7,0.0267,10.7473,35.8668,1.3603,Karhutla,Jolotundo / Bekel,Sedang,Penutupan Jalur,14.44,sdv_gaussian_copula_regime
+SDV-INC-064,-7.6159,112.6022,0,0,22.3639,13.9,0.0,10.3008,31.4973,1.2129,Karhutla,Jolotundo / Bekel,Tinggi,Penutupan Jalur,13.64,sdv_gaussian_copula_regime
+SDV-INC-065,-7.623,112.6122,1,1,20.8668,15.9,6.223,6.6976,43.3282,0.37,Kecelakaan / Kelelahan,Sumber Lumpang,Tinggi,Tektok,15.64,sdv_gaussian_copula_regime
+SDV-INC-066,-7.6144,112.6052,0,0,24.9479,14.9,0.0,13.1373,37.051,4.8231,Karhutla,Jolotundo / Bekel,Sedang,Penutupan Jalur,14.64,sdv_gaussian_copula_regime
+SDV-INC-067,-7.619,112.6118,1,1,19.6894,16.8,36.3082,5.8018,48.6678,0.0,Kecelakaan / Kelelahan,Sumber Lumpang,Tinggi,Tektok,16.54,sdv_gaussian_copula_regime
+SDV-INC-068,-7.6036,112.6298,2,0,19.1799,13.7,15.3738,5.5526,51.0179,0.0,Tersesat / Hipotermia,Kunjorowesi,Tinggi,Camp,13.44,sdv_gaussian_copula_regime
+SDV-INC-069,-7.6165,112.61,1,1,19.1354,14.4,36.4608,5.4447,53.3309,0.0,Kecelakaan / Kelelahan,Tamiajeng,Tinggi,Camp,14.14,sdv_gaussian_copula_regime
+SDV-INC-070,-7.6171,112.6155,1,1,20.0689,16.2,29.1894,6.8647,44.0974,0.0,Kecelakaan / Kelelahan,Jolotundo / Bekel,Tinggi,Tektok,15.94,sdv_gaussian_copula_regime
+SDV-INC-071,-7.6174,112.6249,2,0,20.9962,15.4,3.1437,8.4607,43.0891,0.0,Tersesat / Hipotermia,Tamiajeng,Kritis,Camp,15.14,sdv_gaussian_copula_regime
+SDV-INC-072,-7.6104,112.6229,0,0,25.9669,16.4,0.0782,13.3941,40.723,6.9527,Karhutla,Jolotundo / Bekel,Kritis,Penutupan Jalur,16.14,sdv_gaussian_copula_regime
+SDV-INC-073,-7.618,112.6036,1,1,19.7607,16.0,60.5957,5.5348,27.7059,0.0,Banjir Bandang,Tamiajeng,Tinggi,Tektok,15.74,sdv_gaussian_copula_regime
+SDV-INC-074,-7.6072,112.6311,2,0,20.3322,14.5,0.0,8.6881,45.857,0.0,Tersesat / Hipotermia,Kunjorowesi,Kritis,Camp,14.24,sdv_gaussian_copula_regime
+SDV-INC-075,-7.6223,112.5975,1,1,23.2389,17.1,58.2581,9.3879,26.1683,0.0801,Banjir Bandang,Sumber Lumpang,Kritis,Tektok,16.84,sdv_gaussian_copula_regime
+SDV-INC-076,-7.6181,112.6186,1,0,19.7708,15.1,36.6251,5.5723,43.2,0.0,Tersesat / Hipotermia,Kunjorowesi,Tinggi,Camp,14.84,sdv_gaussian_copula_regime
+SDV-INC-077,-7.6192,112.616,1,1,20.2397,16.2,36.7291,6.0393,43.2,0.0,Kecelakaan / Kelelahan,Tamiajeng,Tinggi,Tektok,15.94,sdv_gaussian_copula_regime
+SDV-INC-078,-7.6112,112.6322,2,0,20.1974,14.4,0.7688,6.3141,43.2,0.0,Tersesat / Hipotermia,Kunjorowesi,Tinggi,Camp,14.14,sdv_gaussian_copula_regime
+SDV-INC-079,-7.6108,112.6211,0,0,25.9394,16.2,0.1221,13.3372,40.4936,6.4703,Karhutla,Multi-Jalur (Trawas-Ngoro),Kritis,Penutupan Jalur,15.94,sdv_gaussian_copula_regime
+SDV-INC-080,-7.6169,112.6235,2,0,20.0602,15.0,37.8176,5.608,34.4067,0.0,Tersesat / Hipotermia,Kunjorowesi,Tinggi,Camp,14.74,sdv_gaussian_copula_regime
+SDV-INC-081,-7.6197,112.6181,1,1,20.4736,15.0,24.8498,6.0585,43.2,0.0,Kecelakaan / Kelelahan,Tamiajeng,Kritis,Camp,14.74,sdv_gaussian_copula_regime
+SDV-INC-082,-7.6233,112.6052,1,1,19.8057,15.2,36.0381,5.4915,47.405,0.0,Banjir Bandang,Jolotundo / Bekel,Tinggi,Camp,14.94,sdv_gaussian_copula_regime
+SDV-INC-083,-7.6158,112.6024,0,0,22.5268,14.0,0.0,10.8684,31.7761,1.3821,Karhutla,Jolotundo / Bekel,Tinggi,Penutupan Jalur,13.74,sdv_gaussian_copula_regime
+SDV-INC-084,-7.6215,112.6181,1,1,19.6307,15.6,0.0,5.5812,54.0133,0.0,Tersesat / Hipotermia,Jolotundo / Bekel,Tinggi,Camp,15.34,sdv_gaussian_copula_regime
+SDV-INC-085,-7.6154,112.6192,1,1,22.5147,16.3,2.7691,12.2685,37.3307,0.5581,Kecelakaan / Kelelahan,Jolotundo / Bekel,Sedang,Tektok,16.04,sdv_gaussian_copula_regime
+SDV-INC-086,-7.6158,112.6025,0,0,22.5435,14.0,0.0,13.0119,31.8768,3.7704,Karhutla,Jolotundo / Bekel,Tinggi,Penutupan Jalur,13.74,sdv_gaussian_copula_regime
+SDV-INC-087,-7.6179,112.6209,1,1,20.1006,15.1,0.0,6.4924,49.3642,0.0,Tersesat / Hipotermia,Tamiajeng,Kritis,Camp,14.84,sdv_gaussian_copula_regime
+SDV-INC-088,-7.6148,112.6044,0,0,24.3634,14.7,0.0,13.067,35.563,4.1804,Karhutla,Jolotundo / Bekel,Sedang,Penutupan Jalur,14.44,sdv_gaussian_copula_regime
+SDV-INC-089,-7.616,112.602,0,0,22.1741,13.8,0.0,12.5956,31.1392,1.9172,Karhutla,Jolotundo / Bekel,Tinggi,Penutupan Jalur,13.54,sdv_gaussian_copula_regime
+SDV-INC-090,-7.615,112.6184,1,0,19.6557,15.0,50.4974,5.6494,36.0305,0.0,Kecelakaan / Kelelahan,Kunjorowesi,Kritis,Camp,14.74,sdv_gaussian_copula_regime
+SDV-INC-091,-7.6222,112.611,1,1,20.1075,16.9,16.2711,6.0228,49.2314,0.7772,Kecelakaan / Kelelahan,Sumber Lumpang,Tinggi,Tektok,16.64,sdv_gaussian_copula_regime
+SDV-INC-092,-7.6201,112.6269,2,0,20.7102,15.2,35.694,5.6628,34.3494,0.0,Tersesat / Hipotermia,Kunjorowesi,Tinggi,Camp,14.94,sdv_gaussian_copula_regime
+SDV-INC-093,-7.6161,112.6162,1,1,20.0025,15.7,37.492,6.2285,43.2,0.0,Kecelakaan / Kelelahan,Tamiajeng,Tinggi,Tektok,15.44,sdv_gaussian_copula_regime
+SDV-INC-094,-7.6083,112.6328,2,0,24.1408,13.6,0.0,12.7429,43.944,0.0,Tersesat / Hipotermia,Kunjorowesi,Sedang,Camp,13.34,sdv_gaussian_copula_regime
+SDV-INC-095,-7.6151,112.6288,2,0,21.0596,16.7,41.3242,8.0976,26.6376,0.0,Tersesat / Hipotermia,Kunjorowesi,Tinggi,Tektok,16.44,sdv_gaussian_copula_regime
+SDV-INC-096,-7.6185,112.6011,1,1,20.3642,16.9,37.2577,8.5854,43.2,0.4872,Banjir Bandang,Sumber Lumpang,Kritis,Tektok,16.64,sdv_gaussian_copula_regime
+SDV-INC-097,-7.6122,112.6145,0,0,25.8352,15.8,0.0,13.3255,39.6127,6.4061,Karhutla,Jolotundo / Bekel,Kritis,Penutupan Jalur,15.54,sdv_gaussian_copula_regime
+SDV-INC-098,-7.6127,112.6119,0,0,25.7925,15.6,0.1904,11.0739,39.3052,1.4489,Karhutla,Multi-Jalur (Trawas-Ngoro),Sedang,Penutupan Jalur,15.34,sdv_gaussian_copula_regime
+SDV-INC-099,-7.6165,112.6181,1,0,20.6539,16.8,21.5525,8.6069,43.2,0.0,Kecelakaan / Kelelahan,Jolotundo / Bekel,Tinggi,Tektok,16.54,sdv_gaussian_copula_regime
+SDV-INC-100,-7.6216,112.6137,1,1,20.0946,16.8,13.385,6.0166,48.7823,0.3243,Kecelakaan / Kelelahan,Sumber Lumpang,Tinggi,Tektok,16.54,sdv_gaussian_copula_regime
+SDV-INC-101,-7.612,112.6154,0,0,25.8468,15.8,0.1531,12.8607,39.759,2.5437,Karhutla,Multi-Jalur (Trawas-Ngoro),Kritis,Penutupan Jalur,15.54,sdv_gaussian_copula_regime
+SDV-INC-102,-7.6111,112.6195,0,0,25.9139,16.1,0.1465,13.201,40.2591,5.4154,Karhutla,Multi-Jalur (Trawas-Ngoro),Kritis,Penutupan Jalur,15.84,sdv_gaussian_copula_regime
+SDV-INC-103,-7.6126,112.6126,0,0,25.8045,15.7,0.1399,12.4111,39.366,1.8518,Karhutla,Multi-Jalur (Trawas-Ngoro),Kritis,Penutupan Jalur,15.44,sdv_gaussian_copula_regime
+SDV-INC-104,-7.621,112.6137,1,1,20.7681,16.3,48.533,6.0263,29.0327,0.0,Kecelakaan / Kelelahan,Tamiajeng,Tinggi,Tektok,16.04,sdv_gaussian_copula_regime
+SDV-INC-105,-7.616,112.6184,1,0,19.1786,15.3,35.7682,5.4562,52.7953,0.0,Tersesat / Hipotermia,Tamiajeng,Tinggi,Camp,15.04,sdv_gaussian_copula_regime
+SDV-INC-106,-7.6109,112.6206,0,0,25.9292,16.2,0.24,12.8816,40.4387,2.7166,Karhutla,Multi-Jalur (Trawas-Ngoro),Kritis,Penutupan Jalur,15.94,sdv_gaussian_copula_regime
+SDV-INC-107,-7.6123,112.6316,2,0,23.8369,16.9,0.0,12.4326,42.4753,0.946,Tersesat / Hipotermia,Tamiajeng,Tinggi,Tektok,16.64,sdv_gaussian_copula_regime
+SDV-INC-108,-7.6176,112.6253,1,0,20.2501,15.1,2.1684,6.0292,45.3345,0.0,Tersesat / Hipotermia,Kunjorowesi,Tinggi,Camp,14.84,sdv_gaussian_copula_regime
+SDV-INC-109,-7.6148,112.6044,0,0,24.3004,14.6,0.0,11.3974,35.5179,1.5676,Karhutla,Jolotundo / Bekel,Sedang,Penutupan Jalur,14.34,sdv_gaussian_copula_regime
+SDV-INC-110,-7.6222,112.602,1,1,20.254,16.2,51.8016,5.7282,35.1637,0.0,Banjir Bandang,Jolotundo / Bekel,Tinggi,Tektok,15.94,sdv_gaussian_copula_regime
+SDV-INC-111,-7.6232,112.6013,1,1,19.1975,15.2,37.7938,5.4127,53.0274,0.0,Kecelakaan / Kelelahan,Jolotundo / Bekel,Tinggi,Camp,14.94,sdv_gaussian_copula_regime
+SDV-INC-112,-7.6164,112.6201,1,0,19.267,13.4,21.4705,5.4588,50.9065,0.0,Tersesat / Hipotermia,Kunjorowesi,Tinggi,Camp,13.14,sdv_gaussian_copula_regime
+SDV-INC-113,-7.6157,112.6305,2,0,20.4495,13.9,0.0,6.7325,46.3839,0.0,Tersesat / Hipotermia,Kunjorowesi,Kritis,Camp,13.64,sdv_gaussian_copula_regime
+SDV-INC-114,-7.6207,112.6161,1,1,20.8526,16.9,36.5342,6.9682,38.6422,0.0,Kecelakaan / Kelelahan,Jolotundo / Bekel,Tinggi,Tektok,16.64,sdv_gaussian_copula_regime
+SDV-INC-115,-7.6136,112.6232,2,0,20.114,15.1,35.8218,6.7434,38.3399,0.0,Tersesat / Hipotermia,Kunjorowesi,Kritis,Camp,14.84,sdv_gaussian_copula_regime
+SDV-INC-116,-7.6101,112.6311,2,0,25.5721,15.2,5.9905,12.4273,26.2759,0.0,Tersesat / Hipotermia,Kunjorowesi,Sedang,Tektok,14.94,sdv_gaussian_copula_regime
+SDV-INC-117,-7.6214,112.6187,1,1,20.8261,16.7,0.0,9.0027,52.9457,1.8473,Tersesat / Hipotermia,Sumber Lumpang,Tinggi,Camp,16.44,sdv_gaussian_copula_regime
+SDV-INC-118,-7.6185,112.6164,1,1,19.307,13.4,14.5172,5.4816,51.7171,0.0,Kecelakaan / Kelelahan,Tamiajeng,Kritis,Camp,13.14,sdv_gaussian_copula_regime
+SDV-INC-119,-7.6114,112.6263,2,0,19.8949,13.8,31.0415,6.0261,43.2,0.0,Tersesat / Hipotermia,Kunjorowesi,Kritis,Camp,13.54,sdv_gaussian_copula_regime
+SDV-INC-120,-7.6099,112.63,2,0,20.1618,15.1,37.2874,6.0501,30.1102,0.0,Tersesat / Hipotermia,Kunjorowesi,Tinggi,Camp,14.84,sdv_gaussian_copula_regime
+SDV-INC-121,-7.6221,112.6082,1,1,21.0951,16.4,54.2218,6.6171,26.5548,0.0,Banjir Bandang,Tamiajeng,Tinggi,Tektok,16.14,sdv_gaussian_copula_regime
+SDV-INC-122,-7.6144,112.6052,0,0,25.0207,14.9,0.0,13.2568,37.1078,5.7377,Karhutla,Jolotundo / Bekel,Sedang,Penutupan Jalur,14.64,sdv_gaussian_copula_regime
+SDV-INC-123,-7.6205,112.6183,1,1,21.0395,15.6,5.6965,8.1132,43.2,0.0,Kecelakaan / Kelelahan,Tamiajeng,Kritis,Tektok,15.34,sdv_gaussian_copula_regime
+SDV-INC-124,-7.6194,112.6237,2,1,21.0532,15.0,18.4734,6.9174,29.9034,0.0,Tersesat / Hipotermia,Kunjorowesi,Kritis,Camp,14.74,sdv_gaussian_copula_regime
+SDV-INC-125,-7.6208,112.6019,1,1,19.8736,15.1,56.1881,5.5559,32.8239,0.0,Banjir Bandang,Tamiajeng,Kritis,Tektok,14.84,sdv_gaussian_copula_regime
+SDV-INC-126,-7.6158,112.6043,1,1,19.3826,16.0,36.8212,5.9452,49.8614,0.0,Kecelakaan / Kelelahan,Sumber Lumpang,Tinggi,Tektok,15.74,sdv_gaussian_copula_regime
+SDV-INC-127,-7.6211,112.617,1,1,20.545,16.0,35.2657,5.9712,43.2,0.0,Kecelakaan / Kelelahan,Tamiajeng,Tinggi,Tektok,15.74,sdv_gaussian_copula_regime
+SDV-INC-128,-7.6151,112.6157,1,0,19.8444,15.6,37.1807,6.8583,43.2,0.0,Kecelakaan / Kelelahan,Jolotundo / Bekel,Kritis,Tektok,15.34,sdv_gaussian_copula_regime
+SDV-INC-129,-7.6133,112.6098,0,0,25.7566,15.5,0.066,12.669,38.9613,1.9785,Karhutla,Jolotundo / Bekel,Sedang,Penutupan Jalur,15.24,sdv_gaussian_copula_regime
+SDV-INC-130,-7.6153,112.6058,1,0,19.1087,14.4,58.1721,5.4128,48.2441,0.0,Kecelakaan / Kelelahan,Tamiajeng,Tinggi,Camp,14.14,sdv_gaussian_copula_regime
+SDV-INC-131,-7.6157,112.6268,2,0,21.0766,16.3,26.9105,9.118,29.4818,0.0,Tersesat / Hipotermia,Kunjorowesi,Tinggi,Tektok,16.04,sdv_gaussian_copula_regime
+SDV-INC-132,-7.6189,112.6146,1,1,20.9399,17.1,45.8102,8.0886,29.2074,0.0,Kecelakaan / Kelelahan,Jolotundo / Bekel,Tinggi,Tektok,16.84,sdv_gaussian_copula_regime
+SDV-INC-133,-7.6156,112.6028,0,0,22.9168,14.1,0.0058,9.7964,32.6553,1.0642,Karhutla,Jolotundo / Bekel,Tinggi,Penutupan Jalur,13.84,sdv_gaussian_copula_regime
+SDV-INC-134,-7.6194,112.6164,1,1,19.4975,15.0,36.691,5.4906,46.5662,0.0,Kecelakaan / Kelelahan,Tamiajeng,Tinggi,Camp,14.74,sdv_gaussian_copula_regime
+SDV-INC-135,-7.6149,112.6042,0,0,24.1338,14.6,0.0,13.0338,35.1675,3.9392,Karhutla,Jolotundo / Bekel,Tinggi,Penutupan Jalur,14.34,sdv_gaussian_copula_regime
+SDV-INC-136,-7.6177,112.6283,2,0,21.677,16.0,4.2338,8.5415,35.8951,0.0,Tersesat / Hipotermia,Kunjorowesi,Tinggi,Tektok,15.74,sdv_gaussian_copula_regime
+SDV-INC-137,-7.6158,112.6215,1,0,19.434,13.2,10.8878,5.5256,48.4415,0.0,Tersesat / Hipotermia,Kunjorowesi,Kritis,Camp,12.94,sdv_gaussian_copula_regime
+SDV-INC-138,-7.6155,112.6196,1,0,19.7683,14.9,35.5138,5.8169,43.2,0.0,Tersesat / Hipotermia,Kunjorowesi,Kritis,Camp,14.64,sdv_gaussian_copula_regime
+SDV-INC-139,-7.6205,112.6154,1,1,19.8343,15.1,42.96,5.5198,43.2,0.0,Kecelakaan / Kelelahan,Kunjorowesi,Tinggi,Camp,14.84,sdv_gaussian_copula_regime
+SDV-INC-140,-7.6239,112.5976,1,1,19.9271,15.5,58.0739,5.4384,37.404,0.0,Banjir Bandang,Jolotundo / Bekel,Tinggi,Tektok,15.24,sdv_gaussian_copula_regime
+SDV-INC-141,-7.616,112.6289,2,0,22.6714,15.1,0.0,10.2418,39.3442,0.0,Tersesat / Hipotermia,Kunjorowesi,Sedang,Camp,14.84,sdv_gaussian_copula_regime
+SDV-INC-142,-7.6171,112.6043,1,1,20.4693,15.3,41.3021,7.7409,31.7969,0.0,Banjir Bandang,Jolotundo / Bekel,Sedang,Tektok,15.04,sdv_gaussian_copula_regime
+SDV-INC-143,-7.6186,112.6229,2,0,19.7358,15.1,42.1477,5.4663,43.2,0.0,Tersesat / Hipotermia,Kunjorowesi,Tinggi,Camp,14.84,sdv_gaussian_copula_regime
+SDV-INC-144,-7.6188,112.6249,1,0,19.2247,13.1,4.7773,5.4175,53.1367,0.0,Tersesat / Hipotermia,Kunjorowesi,Tinggi,Camp,12.84,sdv_gaussian_copula_regime
+SDV-INC-145,-7.6149,112.6041,0,0,24.1205,14.6,0.0,13.2773,35.1695,5.9845,Karhutla,Jolotundo / Bekel,Tinggi,Penutupan Jalur,14.34,sdv_gaussian_copula_regime
+SDV-INC-146,-7.6214,112.6235,1,0,21.01,16.7,1.8288,7.0305,43.2,0.2125,Tersesat / Hipotermia,Tamiajeng,Tinggi,Tektok,16.44,sdv_gaussian_copula_regime
+SDV-INC-147,-7.6159,112.611,1,1,19.1337,13.1,37.7255,5.4296,51.4637,0.0,Kecelakaan / Kelelahan,Tamiajeng,Kritis,Camp,12.84,sdv_gaussian_copula_regime
+SDV-INC-148,-7.6152,112.6036,0,0,23.5657,14.4,0.0,12.8102,34.0806,2.0905,Karhutla,Jolotundo / Bekel,Tinggi,Penutupan Jalur,14.14,sdv_gaussian_copula_regime
+SDV-INC-149,-7.6237,112.6133,1,1,25.5417,17.0,51.585,7.1522,25.9864,0.0,Kecelakaan / Kelelahan,Tamiajeng,Tinggi,Tektok,16.74,sdv_gaussian_copula_regime
+SDV-INC-150,-7.6216,112.6051,1,1,20.6635,15.9,48.5327,6.0446,30.0496,0.0,Banjir Bandang,Jolotundo / Bekel,Kritis,Tektok,15.64,sdv_gaussian_copula_regime
