@@ -209,13 +209,27 @@ export default function OverviewTab({ data, mode, theme = 'dark', onNavigate }) 
             <div className="flex items-start justify-between">
               <div>
                 <span className="text-xs font-medium text-warn">
-                  Gempa &amp; longsor
+                  Potensi longsor &amp; gempa
                 </span>
                 <div className="mt-1.5 flex items-baseline gap-2">
-                  <span className="font-display text-3xl font-bold tabular-nums text-ink">
-                    {cs.compound_rockfall_score}
+                  <span
+                    className={`font-display text-3xl font-bold ${
+                      cs.compound_rockfall_score >= 65
+                        ? 'text-danger'
+                        : cs.compound_rockfall_score >= 35
+                          ? 'text-warn'
+                          : 'text-safe'
+                    }`}
+                  >
+                    {cs.compound_rockfall_score >= 65
+                      ? 'Tinggi'
+                      : cs.compound_rockfall_score >= 35
+                        ? 'Sedang'
+                        : 'Rendah'}
                   </span>
-                  <span className="text-xs text-ink-muted">/ 100 risiko</span>
+                  <span className="font-mono-num text-xs text-ink-muted">
+                    ({Math.round(cs.compound_rockfall_score)}/100)
+                  </span>
                 </div>
               </div>
               <div
@@ -235,10 +249,13 @@ export default function OverviewTab({ data, mode, theme = 'dark', onNavigate }) 
                   {cs.nearby_felt_eq_alert ? 'Peringatan aktif' : 'Aman'}
                 </span>
               </div>
-              <div className="flex justify-between gap-2 text-ink-muted">
-                <span className="whitespace-nowrap">USGS ≤250 km</span>
+              <div
+                className="flex justify-between gap-2 text-ink-muted"
+                title="Total gempa M ≥ 3,5 dalam radius 250 km dari Gunung Penanggungan (USGS 2021–2026)"
+              >
+                <span className="whitespace-nowrap">Riwayat 2021–2026</span>
                 <span className="font-mono-num text-ink whitespace-nowrap">
-                  {data.earthquakes.usgs_stats.total_2021_2026} ({data.earthquakes.usgs_stats.avg_per_month}/bln)
+                  {data.earthquakes.usgs_stats.total_2021_2026}x ({data.earthquakes.usgs_stats.avg_per_month}/bln)
                 </span>
               </div>
             </div>

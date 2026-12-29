@@ -37,6 +37,20 @@ export default function TopographicHero({ data, mode, theme = 'light', onNavigat
 
   const StatusIcon = statusMeta.Icon;
 
+  const riskBand = (score) => {
+    const val = Math.round(Number(score) || 0);
+    if (val >= 65) return { label: 'Tinggi', cls: 'text-danger', val };
+    if (val >= 35) return { label: 'Sedang', cls: 'text-warn', val };
+    return { label: 'Rendah', cls: 'text-safe', val };
+  };
+
+  const factorItems = [
+    { name: 'Hujan & angin', ...riskBand(cs.pillar_scores.cuaca) },
+    { name: 'Kabut & dingin', ...riskBand(cs.pillar_scores.kelembapan) },
+    { name: 'Terik UV', ...riskBand(cs.pillar_scores.matahari_uv) },
+    { name: 'Longsor & gempa', ...riskBand(cs.pillar_scores.gempa_longsor) },
+  ];
+
   const handleCopyBrief = () => {
     const lines = [
       `[SAR-CAST PENANGGUNGAN | ${cs.risk_level}]`,
@@ -197,31 +211,16 @@ export default function TopographicHero({ data, mode, theme = 'light', onNavigat
               </div>
             </div>
 
-            <div className="grid grid-cols-2 sm:grid-cols-4 gap-x-5 gap-y-2 text-xs border-l border-line pl-5">
-              <div>
-                <div className="text-ink-muted">Cuaca</div>
-                <div className="font-mono-num font-semibold text-ink text-sm">
-                  {cs.pillar_scores.cuaca}
+            <div className="grid grid-cols-2 sm:grid-cols-4 gap-x-5 gap-y-2.5 text-xs border-l border-line pl-5">
+              {factorItems.map((f) => (
+                <div key={f.name}>
+                  <div className="text-ink-muted whitespace-nowrap">{f.name}</div>
+                  <div className="mt-0.5 flex items-baseline gap-1.5 whitespace-nowrap">
+                    <span className={`font-semibold text-sm ${f.cls}`}>{f.label}</span>
+                    <span className="font-mono-num text-[11px] text-ink-muted">({f.val}/100)</span>
+                  </div>
                 </div>
-              </div>
-              <div>
-                <div className="text-ink-muted">Kelembapan</div>
-                <div className="font-mono-num font-semibold text-ink text-sm">
-                  {cs.pillar_scores.kelembapan}
-                </div>
-              </div>
-              <div>
-                <div className="text-ink-muted">Terik UV</div>
-                <div className="font-mono-num font-semibold text-ink text-sm">
-                  {cs.pillar_scores.matahari_uv}
-                </div>
-              </div>
-              <div>
-                <div className="text-ink-muted">Gempa</div>
-                <div className="font-mono-num font-semibold text-ink text-sm">
-                  {cs.pillar_scores.gempa_longsor}
-                </div>
-              </div>
+              ))}
             </div>
           </div>
 
