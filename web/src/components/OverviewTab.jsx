@@ -171,95 +171,110 @@ export default function OverviewTab({ data, mode, theme = 'dark', onNavigate }) 
           </div>
 
           {/* Sinar Matahari & UV */}
-          <div className="p-5 flex flex-col justify-between gap-4 sm:border-r xl:border-r-0 border-line">
-            <div className="flex items-start justify-between">
-              <div>
-                <span className="text-xs font-medium text-sun">
-                  Sinar matahari &amp; UV
-                </span>
-                <div className="mt-1.5 flex items-baseline gap-2">
-                  <span className="font-display text-3xl font-bold tabular-nums text-ink">
-                    UV {data.daily_forecast_7d[0]?.uv_max ?? snap.uv_index}
-                  </span>
-                  <span className="text-xs text-ink-muted">Puncak hari ini</span>
+          {(() => {
+            const uvPeak = Number(data.daily_forecast_7d[0]?.uv_max ?? snap.uv_index ?? 0);
+            const uvLevel =
+              uvPeak >= 11
+                ? 'Ekstrem'
+                : uvPeak >= 8
+                  ? 'Sangat tinggi'
+                  : uvPeak >= 6
+                    ? 'Tinggi'
+                    : uvPeak >= 3
+                      ? 'Sedang'
+                      : 'Rendah';
+            return (
+              <div className="p-5 flex flex-col justify-between gap-4 sm:border-r xl:border-r-0 border-line">
+                <div className="flex items-start justify-between">
+                  <div>
+                    <span className="text-xs font-medium text-sun">
+                      Sinar matahari &amp; UV
+                    </span>
+                    <div className="mt-1.5 flex items-baseline gap-2">
+                      <span className="font-display text-3xl font-bold tabular-nums text-ink">
+                        UV {uvPeak}
+                      </span>
+                      <span className="text-xs text-ink-muted">{uvLevel} · puncak hari ini</span>
+                    </div>
+                  </div>
+                  <div className="p-2 rounded-lg bg-sun/14 text-sun">
+                    <Sun className="w-4 h-4" />
+                  </div>
+                </div>
+                <div className="space-y-1.5 text-xs pt-3 border-t border-line/70">
+                  <div className="flex justify-between text-ink-secondary">
+                    <span>UV saat ini / cerah</span>
+                    <span className="font-mono-num font-semibold text-ink">
+                      {snap.uv_index} / {snap.uv_clear_sky}
+                    </span>
+                  </div>
+                  <div className="flex justify-between text-ink-muted">
+                    <span>Suhu terasa &amp; awan</span>
+                    <span className="font-mono-num text-ink">
+                      {snap.feels_like_c}°C ({snap.cloud_cover_pct}% awan)
+                    </span>
+                  </div>
                 </div>
               </div>
-              <div className="p-2 rounded-lg bg-sun/14 text-sun">
-                <Sun className="w-4 h-4" />
-              </div>
-            </div>
-            <div className="space-y-1.5 text-xs pt-3 border-t border-line/70">
-              <div className="flex justify-between text-ink-secondary">
-                <span>UV saat ini / cerah</span>
-                <span className="font-mono-num font-semibold text-ink">
-                  {snap.uv_index} / {snap.uv_clear_sky}
-                </span>
-              </div>
-              <div className="flex justify-between text-ink-muted">
-                <span>Suhu terasa &amp; awan</span>
-                <span className="font-mono-num text-ink">
-                  {snap.feels_like_c}°C ({snap.cloud_cover_pct}% awan)
-                </span>
-              </div>
-            </div>
-          </div>
+            );
+          })()}
 
           {/* Gempa & Longsor */}
-          <div className="p-5 flex flex-col justify-between gap-4">
-            <div className="flex items-start justify-between">
-              <div>
-                <span className="text-xs font-medium text-warn">
-                  Potensi longsor &amp; gempa
-                </span>
-                <div className="mt-1.5 flex items-baseline gap-2">
-                  <span
-                    className={`font-display text-3xl font-bold ${
-                      cs.compound_rockfall_score >= 65
-                        ? 'text-danger'
-                        : cs.compound_rockfall_score >= 35
-                          ? 'text-warn'
-                          : 'text-safe'
+          {(() => {
+            const rockScore = Math.round(cs.compound_rockfall_score);
+            const rockLevel =
+              rockScore >= 65
+                ? { label: 'Tinggi', cls: 'text-danger' }
+                : rockScore >= 35
+                  ? { label: 'Sedang', cls: 'text-warn' }
+                  : { label: 'Rendah', cls: 'text-safe' };
+            return (
+              <div className="p-5 flex flex-col justify-between gap-4">
+                <div className="flex items-start justify-between">
+                  <div>
+                    <span className="text-xs font-medium text-warn">
+                      Potensi longsor &amp; gempa
+                    </span>
+                    <div className="mt-1.5 flex items-baseline gap-1.5">
+                      <span className="font-display text-3xl font-bold tabular-nums text-ink">
+                        {rockScore}
+                      </span>
+                      <span className="font-mono-num text-xs text-ink-muted">/100</span>
+                      <span className={`text-xs font-semibold ${rockLevel.cls}`}>
+                        ({rockLevel.label})
+                      </span>
+                    </div>
+                  </div>
+                  <div
+                    className={`p-2 rounded-lg ${
+                      cs.nearby_felt_eq_alert
+                        ? 'bg-danger/15 text-danger'
+                        : 'bg-warn/12 text-warn'
                     }`}
                   >
-                    {cs.compound_rockfall_score >= 65
-                      ? 'Tinggi'
-                      : cs.compound_rockfall_score >= 35
-                        ? 'Sedang'
-                        : 'Rendah'}
-                  </span>
-                  <span className="font-mono-num text-xs text-ink-muted">
-                    ({Math.round(cs.compound_rockfall_score)}/100)
-                  </span>
+                    <Activity className="w-4 h-4" />
+                  </div>
+                </div>
+                <div className="space-y-1.5 text-xs pt-3 border-t border-line/70">
+                  <div className="flex justify-between text-ink-secondary">
+                    <span>Gempa dekat BMKG</span>
+                    <span className={`font-semibold ${cs.nearby_felt_eq_alert ? 'text-danger' : 'text-safe'}`}>
+                      {cs.nearby_felt_eq_alert ? 'Peringatan aktif' : 'Aman'}
+                    </span>
+                  </div>
+                  <div
+                    className="flex justify-between gap-2 text-ink-muted"
+                    title="Total gempa M ≥ 3,5 dalam radius 250 km dari Gunung Penanggungan (USGS 2021–2026)"
+                  >
+                    <span className="whitespace-nowrap">Riwayat 2021–2026</span>
+                    <span className="font-mono-num text-ink whitespace-nowrap">
+                      {data.earthquakes.usgs_stats.total_2021_2026}x ({data.earthquakes.usgs_stats.avg_per_month}/bln)
+                    </span>
+                  </div>
                 </div>
               </div>
-              <div
-                className={`p-2 rounded-lg ${
-                  cs.nearby_felt_eq_alert
-                    ? 'bg-danger/15 text-danger'
-                    : 'bg-warn/12 text-warn'
-                }`}
-              >
-                <Activity className="w-4 h-4" />
-              </div>
-            </div>
-            <div className="space-y-1.5 text-xs pt-3 border-t border-line/70">
-              <div className="flex justify-between text-ink-secondary">
-                <span>Gempa dekat BMKG</span>
-                <span className={`font-semibold ${cs.nearby_felt_eq_alert ? 'text-danger' : 'text-safe'}`}>
-                  {cs.nearby_felt_eq_alert ? 'Peringatan aktif' : 'Aman'}
-                </span>
-              </div>
-              <div
-                className="flex justify-between gap-2 text-ink-muted"
-                title="Total gempa M ≥ 3,5 dalam radius 250 km dari Gunung Penanggungan (USGS 2021–2026)"
-              >
-                <span className="whitespace-nowrap">Riwayat 2021–2026</span>
-                <span className="font-mono-num text-ink whitespace-nowrap">
-                  {data.earthquakes.usgs_stats.total_2021_2026}x ({data.earthquakes.usgs_stats.avg_per_month}/bln)
-                </span>
-              </div>
-            </div>
-          </div>
+            );
+          })()}
         </div>
       </section>
 
